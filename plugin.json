@@ -1,0 +1,6 @@
+{
+  "name": "compaction-notifier",
+  "displayName": "Compaction Notifier",
+  "description": "Detects context compaction checkpoints in transcript.jsonl and displays an inline reminder with the cumulative compaction count on each subsequent turn.",
+  "version": "1.0.0"
+}

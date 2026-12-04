@@ -1,0 +1,11 @@
+{
+  "compaction-notifier": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./check-compaction.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}
